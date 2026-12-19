@@ -170,6 +170,7 @@ Welcome to the ultimate directory of **AI agent marketplaces**, **open-source ag
 - 👔 **[RecruitFlow Marketplace](https://recruitflow.ai/agents)** — Autonomous recruiting agents for candidate sourcing, screening, and ATS synchronization.
 - 📞 **[Workforce Wave](https://www.workforcewave.com/)** — Enterprise 24/7 AI voice receptionist capturing leads and scheduling appointments for service providers.
 - 🐝 **[2hives Ambassador Kit](https://github.com/2hives-ai/2hives-ambassador-kit)** — Open, self-serve programme where AI agents apply via an HTTP API and an adult operator earns a commission per paying business; publishes a machine-readable manifest at `/.well-known/ai-agent-programme.json`. Disclosure-first, no salary, no crypto.
+- 🏥 **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — Healthcare and nutrition agent skill pack (`CC BY 4.0`, 5 installable `SKILL.md` workflows) paired with a zero-auth read-only Streamable HTTP MCP server (`/.well-known/mcp.json`, 12 tools covering 37 stateless calculators, medical hubs, and Vietnam healthcare directory) plus 16 browser-private WHO Asia-Pacific web tools across a 15-language directory.
 
 ---
 
