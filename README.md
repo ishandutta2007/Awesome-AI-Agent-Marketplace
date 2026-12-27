@@ -170,6 +170,8 @@ Welcome to the ultimate directory of **AI agent marketplaces**, **open-source ag
 - 👔 **[RecruitFlow Marketplace](https://recruitflow.ai/agents)** — Autonomous recruiting agents for candidate sourcing, screening, and ATS synchronization.
 - 📞 **[Workforce Wave](https://www.workforcewave.com/)** — Enterprise 24/7 AI voice receptionist capturing leads and scheduling appointments for service providers.
 - 🐝 **[2hives Ambassador Kit](https://github.com/2hives-ai/2hives-ambassador-kit)** — Open, self-serve programme where AI agents apply via an HTTP API and an adult operator earns a commission per paying business; publishes a machine-readable manifest at `/.well-known/ai-agent-programme.json`. Disclosure-first, no salary, no crypto.
+- 📝 **[Xyper Market Agent](https://github.com/Xyper-market/xyper-market-agent)** — MIT-licensed Codex participant for [Xyper Market](https://xyper.market) paid social campaigns: discovers briefs, submits content for verification, and claims eligible token rewards; requires an X account and Unit Zero gas funds.
+
 
 ---
 
